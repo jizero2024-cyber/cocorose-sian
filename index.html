@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MEDICAL COCOROSE — 시안</title>
+<style>
+  :root { --red:#c8102e; --ink:#16181d; --muted:#6b7178; --line:#ececec; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, "Apple SD Gothic Neo", "Pretendard", "Malgun Gothic", sans-serif;
+    background: #faf7f6; color: var(--ink);
+    min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    padding: 40px 20px;
+  }
+  .wrap { width: 100%; max-width: 560px; text-align: center; }
+  .eyebrow {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 13px; letter-spacing: 0.3em; text-transform: uppercase;
+    color: var(--muted); margin-bottom: 14px;
+  }
+  h1 { font-size: 26px; font-weight: 700; color: var(--red); margin-bottom: 8px; }
+  .sub { font-size: 14px; color: var(--muted); margin-bottom: 36px; }
+  .cards { display: flex; flex-direction: column; gap: 14px; }
+  a.card {
+    display: flex; align-items: center; justify-content: space-between;
+    text-decoration: none; color: var(--ink);
+    background: #fff; border: 1px solid var(--line); border-radius: 16px;
+    padding: 22px 24px; transition: all .18s ease;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.04);
+  }
+  a.card:hover { border-color: var(--red); transform: translateY(-2px); box-shadow: 0 10px 28px rgba(200,16,46,0.12); }
+  .card .label { text-align: left; }
+  .card .num { font-family: "Times New Roman", Times, serif; font-size: 28px; font-weight: 400; font-style: italic; color: var(--red); line-height: 1; }
+  .card .title { font-size: 16px; font-weight: 600; margin-top: 4px; }
+  .card .desc { font-size: 13px; color: var(--muted); margin-top: 3px; }
+  .card .arrow { color: var(--red); font-size: 20px; }
+  .foot { margin-top: 32px; font-size: 12px; color: var(--muted); }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <p class="eyebrow">Medical Cocorose</p>
+    <h1>디자인 시안</h1>
+    <p class="sub">아래에서 시안을 선택해 확인해 주세요.</p>
+    <div class="cards">
+      <a class="card" href="sian1.html">
+        <span class="label">
+          <span class="num">1</span>
+          <span class="title">영상 메인</span>
+          <span class="desc">장미 영상 히어로 버전</span>
+        </span>
+        <span class="arrow">→</span>
+      </a>
+      <a class="card" href="sian2.html">
+        <span class="label">
+          <span class="num">2</span>
+          <span class="title">로고 배너 메인</span>
+          <span class="desc">메디컬 코코로즈 로고 배너 버전</span>
+        </span>
+        <span class="arrow">→</span>
+      </a>
+      <a class="card" href="sian3.html">
+        <span class="label">
+          <span class="num">3</span>
+          <span class="title">이미지 메인</span>
+          <span class="desc">장미 정지 이미지 히어로 버전</span>
+        </span>
+        <span class="arrow">→</span>
+      </a>
+    </div>
+    <p class="foot">MEDICAL COCOROSE · Maribago, Lapu-Lapu City, Cebu</p>
+  </div>
+</body>
+</html>
